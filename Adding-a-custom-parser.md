@@ -23,6 +23,10 @@ obj.type = ; //(string) a type (string, number, boolean)
 obj.unit = ; //(string) a unit or none ('°C', '%', '')
 ```
 
+#### Geolocation
+
+> Payloads can contain GPS coordinates, WiFi mac address, BLE mac address & more... The platform can decode these automatically and create geoloc objets linked to receveived messages.
+
 If the payload cointains GPS coordinates you have to respecting the following naming for latitude and longitude keys:
 
 ```javascript
@@ -36,6 +40,19 @@ obj = {};
 obj.key = 'lng';
 obj.value = 2.294694;
 obj.type = 'number';
+obj.unit = '';
+parsedData.push(obj);
+```
+
+#### Creation date
+
+If you wish to override the creation date of the message and if the payload cointains a timestamp, you have to follow:
+
+```javascript
+obj = {};
+obj.key = 'time';
+obj.value = new Date(1527149661 * 1000);
+obj.type = 'date';
 obj.unit = '';
 parsedData.push(obj);
 ```
