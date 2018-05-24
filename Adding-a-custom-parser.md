@@ -46,7 +46,7 @@ parsedData.push(obj);
 
 #### Creation date
 
-If you wish to override the creation date of the message and if the payload cointains a timestamp, you have to follow:
+If you wish to override the creation date of the message and if the payload contains a timestamp, please follow:
 
 ```javascript
 obj = {};
