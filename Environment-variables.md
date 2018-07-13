@@ -1,4 +1,4 @@
-Below are the **mandatory** environment variables to set:
+Below are the **mandatory** environment variables you have to set:
 
 | NAME        | VALUE                                        |
 |:------------|:---------------------------------------------|
@@ -6,7 +6,7 @@ Below are the **mandatory** environment variables to set:
 | SECRET      | A secret used to encrypt connector passwords |
 
 
-Below are the **optional** environment variables to set:
+Below are the **optional** environment variables you can set:
 
 | NAME            | VALUE                                            |
 |:----------------|:-------------------------------------------------|
