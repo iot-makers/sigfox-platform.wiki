@@ -27,19 +27,31 @@ obj.unit = ; //(string) a unit or none ('°C', '%', '')
 
 > Payloads can contain GPS coordinates, WiFi mac address, BLE mac address & more... The platform can decode these automatically and create geoloc objets linked to receveived messages.
 
-If the payload cointains GPS coordinates you have to respecting the following naming for latitude and longitude keys:
+If the payload contains GPS positioning you have to respect the following naming for the latitude and longitude keys:
 
 ```javascript
 obj = {};
 obj.key = 'lat';
-obj.value = 48.858093;
+obj.value = <your_latitude_here>;
 obj.type = 'number';
 obj.unit = '';
 parsedData.push(obj);
 obj = {};
 obj.key = 'lng';
-obj.value = 2.294694;
+obj.value = <your_longitude_here>;
 obj.type = 'number';
+obj.unit = '';
+parsedData.push(obj);
+```
+
+If the payload contains beacon positioning you have to respect the following naming for the beacon ID:
+> Make sure you created a beacon on the "Beacons" page first.
+
+```javascript
+obj = {};
+obj.key = 'beaconId';
+obj.value = '<your_beacon_id_here>';
+obj.type = 'string';
 obj.unit = '';
 parsedData.push(obj);
 ```
