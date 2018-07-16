@@ -56,6 +56,25 @@ obj.unit = '';
 parsedData.push(obj);
 ```
 
+If the payload contains WiFi positioning you have to respect the following naming for the WiFi mac addresses:
+> Make sure you added the service provider environment variables first.
+
+```javascript
+obj = {};
+obj.key = 'wlanMac1';
+obj.value = '<first_mac_address>';
+obj.type = 'string';
+obj.unit = '';
+parsedData.push(obj);
+obj = {};
+obj.key = 'wlanMac2';
+obj.value = '<second_mac_address>';
+obj.type = 'string';
+obj.unit = '';
+parsedData.push(obj);
+etc.
+```
+
 #### Creation date
 
 If you wish to override the creation date of the message and if the payload contains a timestamp, please follow:
