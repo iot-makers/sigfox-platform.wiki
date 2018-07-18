@@ -56,21 +56,21 @@ obj.unit = '';
 parsedData.push(obj);
 ```
 
-If the payload contains WiFi positioning you have to respect the following naming for the WiFi mac addresses:
-> Make sure you added the service provider environment variables first.
+If the payload contains WiFi positioning you have to respect the following naming for the WiFi mac addresses and RSSI (if any):
+> Make sure you added the service provider environment variables first (for HERE, you need at least 2 mac addresses for privacy reasons).
 
 ```javascript
 obj = {};
-obj.key = 'wlanMac1';
+obj.key = 'wlan_1';
 obj.value = '<first_mac_address>';
 obj.type = 'string';
-obj.unit = '';
+obj.unit = '<associated_rssi_if_given>';
 parsedData.push(obj);
 obj = {};
-obj.key = 'wlanMac2';
+obj.key = 'wlan_2';
 obj.value = '<second_mac_address>';
 obj.type = 'string';
-obj.unit = '';
+obj.unit = '<associated_rssi_if_given>';
 parsedData.push(obj);
 etc.
 ```
