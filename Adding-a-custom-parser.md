@@ -44,6 +44,17 @@ obj.unit = '';
 parsedData.push(obj);
 ```
 
+If the payload contains Ubiscale data for cloud GPS positioning you have to respect the following:
+
+```javascript
+obj = {};
+obj.key = 'ubiscale';
+obj.value = <your_ubiscale_data>;
+obj.type = 'string';
+obj.unit = '';
+parsedData.push(obj);
+```
+
 If the payload contains beacon positioning you have to respect the following naming for the beacon ID:
 > Make sure you created a beacon on the "Beacons" page first.
 
