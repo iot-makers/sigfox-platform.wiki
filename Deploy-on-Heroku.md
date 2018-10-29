@@ -19,6 +19,7 @@ If you are not familiar with Heroku, just create an account an follow the proced
 
 1. **Create a new app:**
 
+Use the `heroku` branch
 ![create app](https://raw.githubusercontent.com/luisomoreau/sigfox-platform/master/doc/img/deploy-1.png)
 
 2. **Build & deploy app:**
